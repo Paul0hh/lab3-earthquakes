@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { 
+        "name": "Seattle",
+        "value": 10,
+        "timestamp": "2025-10-20T00:00:00Z"
+      },
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [-122.3321, 47.6062] 
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { 
+        "name": "Houston",
+        "value": 8,
+        "timestamp": "2025-10-22T00:00:00Z"
+      },
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [-95.3698, 29.7604] 
+      }
+    }
+  ]
+}
