@@ -24,15 +24,24 @@
             height: 100vh;
             flex-direction: row;
             align-items: stretch;
+            position: relative;
+            position: relative;
         }
 
         #side-panel {
-            flex-basis: 500px;
-            overflow-y: scroll;
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 100vh;
+            width: 500px;
+            background: rgba(255,255,255,0.95);
+            overflow-y: auto;
+            z-index: 10;
         }
 
         #map {
             flex-grow: 1;
+            width: 100%;
         }
 
         button {
@@ -55,6 +64,11 @@
         tr:nth-child(even) {
             background-color: #f2f2f2;
         }
+
+        @media (max-width: 1024px) {
+        #side-panel { display: none; }
+        }
+
     </style>
 </head>
 
@@ -85,7 +99,7 @@
         // Create the map object
         let map = new mapboxgl.Map({
             container: 'map', // container ID
-            style: 'mapbox://styles/mapbox/satellite-v9', // style URL (same as example)
+            style: 'mapbox://styles/mapbox/streets-v11', 
             zoom: 5, // starting zoom
             center: [-95, 39] // starting center for USA data
         });
